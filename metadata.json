@@ -1,0 +1,5 @@
+{
+  "name": "Faculty Class Notification System",
+  "description": "A comprehensive web-based notification system for faculty to manage weekly timetables and receive automated reminders 10 minutes before classes.",
+  "requestFramePermissions": []
+}
